@@ -133,7 +133,7 @@ export const publications: Publication[] = [
 
 {
     category: 'articles',
-    year: '2025',
+    year: '2026',
     type: 'Conference proceedings',
     title: 'The EUR-Lex Retrieval Dataset: A Section-Aware and Human-Annotated  Dataset for Long-Form Similar Case Retrieval',
     authors: 'Christof Koolen',
