@@ -126,7 +126,7 @@ export const publications: Publication[] = [
   },
 
 
-// ARTICLES AND BOOK CHAPTERS  
+// ARTICLES, CONFERENCE PROCEEDINGS AND BOOK CHAPTERS  
 
 
 {
@@ -158,6 +158,31 @@ export const publications: Publication[] = [
     pages     = {101--118},
     doi       = {10.18653/2026.nllp-1.11},
     url       = {https://aclanthology.org/2026.nllp-1.11/}
+}`
+},
+
+{
+    category: 'articles',
+    year: '2026',
+    type: 'Dataset',
+    title: 'The EUR-Lex Retrieval Dataset',
+    authors: 'Christof Koolen',
+    venue: 'KU Leuven Research Data Repository',
+    links: [
+      {
+        label: 'Dataset',
+        href: 'https://doi.org/10.48804/TK4IER'
+      }
+    ],
+    oscola: `Christof Koolen, ‘The EUR-Lex Retrieval Dataset’ (<em>KU Leuven Research Data Repository</em>, 28 July 2026) DOI: 10.48804/TK4IER`,
+    bibtex: `@dataset{koolen-2026-eurlex-dataset,
+  author    = {Koolen, Christof},
+  title     = {The {EUR}-Lex Retrieval Dataset},
+  year      = {2026},
+  version   = {1.0},
+  publisher = {KU Leuven RDR},
+  doi       = {10.48804/TK4IER},
+  url       = {https://doi.org/10.48804/TK4IER}
 }`
 },
 
