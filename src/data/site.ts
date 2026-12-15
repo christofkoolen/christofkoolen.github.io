@@ -130,33 +130,36 @@ export const publications: Publication[] = [
 
 
 
-  {
+
+{
     category: 'articles',
     year: '2025',
-    type: 'Journal article',
-    title: 'De Digital Services Act na één jaar: naar een meer betrouwbare onlineomgeving?',
-    authors: 'Christof Koolen and Monica Schellemans',
-    venue: '46(2) Computerrecht: Tijdschrift voor Informatica, Telecommunicatie en Recht 86–103',
+    type: 'Conference proceedings',
+    title: 'The EUR-Lex Retrieval Dataset: A Section-Aware and Human-Annotated  Dataset for Long-Form Similar Case Retrieval',
+    authors: 'Christof Koolen',
+    venue: 'Proceedings of the Natural Legal Language Processing Workshop 2026 101–118',
     links: [
       {
         label: 'PDF',
-        href: '/publications/Koolen_and_Schellemans_2025_DSA.pdf'
+        href: '/publications/Koolen_2026-EUR-Lex_Retrieval_Dataset.pdf'
       },
       {
         label: 'Publisher',
-        href: 'https://www.inview.nl/document/id48f2351fa62e4f648138c688146a9af2/'
+        href: 'https://aclanthology.org/2026.nllp-1.11/'
       }
     ],
-    oscola: `Christof Koolen and Monica Schellemans, ‘De Digital Services Act na één jaar: naar een meer betrouwbare onlineomgeving?’ (2025) 46(2) Computerrecht: Tijdschrift voor Informatica, Telecommunicatie en Recht 86–103`,
-    bibtex: `@article{koolen_2025_dsa,
-    author = {Koolen, Christof and Schellemans, Monica},
-    title = {De Digital Services Act na één jaar: naar een meer betrouwbare onlineomgeving?},
-    journal = {Computerrecht: Tijdschrift voor Informatica, Telecommunicatie en Recht},
-    publisher = {Wolters Kluwer},
-    year = {2025},
-    volume = {46},
-    number = {2},
-    pages = {86--103}
+    oscola: `Christof Koolen, ‘The EUR-Lex Retrieval Dataset: A Section-Aware and Human-Annotated  Dataset for Long-Form Similar Case Retrieval’ (2026) Proceedings of the Natural Legal Language Processing Workshop 2026 101–118`,
+    bibtex: `@inproceedings{koolen-2026-eurlex,
+  title     = {The {EUR}-Lex Retrieval Dataset: A Section-Aware and Human-Annotated Dataset for Long-Form Similar Case Retrieval},
+  author    = {Koolen, Christof},
+  booktitle = {Proceedings of the Natural Legal Language Processing Workshop 2026},
+  month     = oct,
+  year      = {2026},
+  address   = {Budapest, Hungary},
+  publisher = {Association for Computational Linguistics},
+  pages     = {101--118},
+  doi       = {10.18653/2026.nllp-1.11},
+  url       = {https://aclanthology.org/2026.nllp-1.11/}
   }`
   },
   {
